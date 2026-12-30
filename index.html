@@ -139,3 +139,4 @@ function done(r,date){try{sessionStorage.removeItem('corner116')}catch(e){}
 document.addEventListener('input',function(){if($('err'))$('err').textContent=''});$('zoom').onclick=function(){this.hidden=true};document.onkeydown=function(e){if(e.key==='Escape')$('zoom').hidden=true};
 google.script.run.withSuccessHandler(function(x){D=x;app.textContent='';build()}).withFailureHandler(function(){$('load').textContent='菜單載入失敗，請重新整理頁面，或來電 (02) 2521-2148。'}).data();
 </script></body></html>
+<!-- corner-cafe.github.io/order -->
